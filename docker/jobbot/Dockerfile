@@ -1,5 +1,5 @@
 # JobBot: the Hermes agent gateway for @DkkyAIJobBot, pinned by digest.
-FROM nousresearch/hermes-agent:v2026.9.24@sha256:fca358f12efd65bfaaca05884166f15c0e2788375ca30d77061ac1ebc96452b7
+FROM nousresearch/hermes-agent:v1.0.3@sha256:a573bcc2879965f535d2f4be4dae7165df041f162872afde5ad5d87064682761
 
 # Config, persona, workflows and plugins are baked in root-owned, then seeded into /opt/data
 # on every start (cont-init 03 runs after the image's own 01 setup and before the gateway).

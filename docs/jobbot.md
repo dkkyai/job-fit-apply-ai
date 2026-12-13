@@ -322,5 +322,5 @@ Anything that touches how fills are planned or run should be rehearsed against t
 
 - **Your own resume is never read.** An uploaded PDF or .docx goes to the site untouched, and answers come from the profile. If the file says something the profile doesn't, the form follows the profile.
 
-- **Memory is Hermes's built-in** (`MEMORY.md` / `USER.md`). The planned separate Hindsight bank needs a provider that isn't in the `v2026.9.24` image.
+- **Memory is Hermes's built-in** (`MEMORY.md` / `USER.md`). The planned separate Hindsight bank needs a provider that isn't in the pinned image.
 - **Workflows are in the persona, not skills.** They live in `docker/jobbot/skills/*.md` and are appended to the persona at boot. Hermes's skills toolset is disabled, because it would let the agent write its own skills.
